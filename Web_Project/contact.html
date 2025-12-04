@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Abrham Yewulsew - Web Developer">
+    <title>Abrham Yewulsew | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html">
+                <div class="logo">
+                    <h1>Abrham Y.</h1>
+                </div>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-intro">
+            <div class="container">
+                <h1>Get In Touch</h1>
+                <p class="subtitle">I'd love to hear about your project</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container grid">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <p>Feel free to reach out for project inquiries, collaboration opportunities, or just to say hello.
+                    </p>
+
+                    <address>
+                        <div class="contact-method">
+                            <h3>Email</h3>
+                            <a href="abrham@example.com">abrham@example.com</a>
+                        </div>
+                        <div class="contact-method">
+                            <h3>Phone</h3>
+                            <a href="tel:+1234567890">+1 (234) 567-890</a>
+                        </div>
+                        <div class="contact-method">
+                            <h3>Location</h3>
+                            <p>Addis Ababa, Ethiopia</p>
+                        </div>
+                    </address>
+
+                    <div class="office-hours">
+                        <h3>Availability</h3>
+                        <ul>
+                            <li><strong>Monday-Friday:</strong> 9:00 AM - 5:00 PM.</li>
+                            <li><strong>Weekends:</strong> By appointment.</li>
+                        </ul>
+                    </div>
+
+                    <div class="social-links">
+                        <h3><span class="connect">Connect</span> </h3>
+                        <ul>
+                            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            </li>
+                            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Send a Message</h2>
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="priority">Priority</label>
+                            <select id="priority" name="priority">
+                                <option value="low">Low</option>
+                                <option value="normal" selected>Normal</option>
+                                <option value="high">High</option>
+                            </select>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to newsletter</label>
+                        </div>
+                        <button type="submit" class="btn1 "><strong>Send Message</strong></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <details class="faq-item">
+                        <summary>What types of projects do you take on?</summary>
+                        <div class="faq-content">
+                            <p>I specialize in responsive website development with a focus on semantic HTML and modern
+                                CSS. My typical projects include business websites, portfolios, and web applications.
+                                I'm particularly interested in projects that prioritize accessibility and performance.
+                            </p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What is your hourly rate?</summary>
+                        <div class="faq-content">
+                            <p>My rates vary depending on project scope and complexity. After discussing your
+                                requirements, I can provide a fixed project quote or hourly rate. For reference, my
+                                standard rate ranges between $50-$100 per hour depending on the work involved.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What is your typical turnaround time?</summary>
+                        <div class="faq-content">
+                            <p>For standard websites, I typically deliver within 2-4 weeks from project start. More
+                                complex applications may take 6-8 weeks. I'll provide a detailed timeline after our
+                                initial consultation based on your specific requirements.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do you offer ongoing maintenance?</summary>
+                        <div class="faq-content">
+                            <p>Yes, I offer monthly maintenance plans that include updates, security monitoring, and
+                                content changes. These are customized based on your needs and can be discussed after
+                                your website launch.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span>2025 Abrham Yewulsew. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
